@@ -1,0 +1,73 @@
+/* Playful storyboard theme */
+body {
+    background: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.board-card {
+    border: 2px solid #4a90e2;
+    border-radius: 12px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.board-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(74, 144, 226, 0.2);
+}
+
+.story-card {
+    border: 2px solid #ff6b6b;
+    border-radius: 12px;
+    background: #fff;
+    transition: box-shadow 0.2s;
+}
+.story-card:hover {
+    box-shadow: 0 4px 12px rgba(255, 107, 107, 0.3);
+}
+
+.card-header {
+    background: linear-gradient(135deg, #ff6b6b, #ffa07a);
+    color: white;
+    border-bottom: none;
+}
+
+.card-header .badge {
+    font-size: 0.7rem;
+}
+
+.card-footer {
+    background: #f1f3f5;
+    border-top: 1px solid #dee2e6;
+}
+
+.btn-outline-primary {
+    border-color: #4a90e2;
+    color: #4a90e2;
+}
+.btn-outline-primary:hover {
+    background: #4a90e2;
+    color: white;
+}
+
+.btn-outline-danger {
+    border-color: #ff6b6b;
+    color: #ff6b6b;
+}
+.btn-outline-danger:hover {
+    background: #ff6b6b;
+    color: white;
+}
+
+.sortable-ghost {
+    opacity: 0.4;
+    background: #c8e6c9;
+}
+
+/* Filter dropdown */
+#statusFilter {
+    border-color: #4a90e2;
+}
+
+/* Comments */
+.collapse .border {
+    border-color: #ced4da !important;
+}
